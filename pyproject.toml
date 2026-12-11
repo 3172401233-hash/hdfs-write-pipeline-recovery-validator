@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hdfs-write-pipeline-recovery-validator"
+version = "1.0.0"
+description = "Deterministic HDFS write-pipeline recovery, generation fencing and SLO validator"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+hdfs-pipeline-recovery = "hdfs_pipeline_recovery.__main__:main"
+
+[tool.setuptools]
+packages = ["hdfs_pipeline_recovery"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
